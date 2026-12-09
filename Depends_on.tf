@@ -1,3 +1,4 @@
+#Here bucket will create first after that instance will create
 
 resource "aws_instances" "my_instance" {
 ami = ""
